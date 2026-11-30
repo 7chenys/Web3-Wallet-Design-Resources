@@ -1,0 +1,16 @@
+{
+  "wait1Seconds": 0.5,
+  "wait2Seconds": 2.0,
+  "copyStartSeconds": 0.5,
+  "buttonStartSeconds": 2.5,
+  "fadeDurationSeconds": 0.8,
+  "buttonDurationSeconds": 0.6,
+  "B": {
+    "titleMoveDesignPx": 12,
+    "descriptionMoveDesignPx": 8,
+    "descriptionStaggerSeconds": 0.1
+  },
+  "durationSeconds": 6.5,
+  "fps": 60,
+  "source": "Existing Figma 2x exports; no redrawing of UI."
+}

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+<g id="发送／结果">
+<g clip-path="url(#clip0_4_50)">
+<rect width="390" height="844" rx="28" fill="#F5F7FB" />
+<g id="Status">
+<rect width="390" height="32" fill="#F5F7FB" />
+<text id="9:41" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Manrope" font-size="12" font-weight="600" letter-spacing="0em"><tspan x="24" y="20.596">9:41</tspan></text>
+<text id="5G   ▰" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="333" y="20.4">5G   ▰</tspan></text>
+</g>
+<g id="Header">
+<rect width="390" height="68" transform="translate(0 32)" fill="#F5F7FB" />
+<g id="返回">
+<g id="icon/back">
+<path id="Vector" d="M44.625 71.25L39.375 66L44.625 60.75" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#14213C" />
+</g>
+</g>
+<g id="Title">
+<text id="交易结果" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="72" y="73.2">交易结果</tspan></text>
+</g>
+</g>
+<g id="Viewport">
+<g id="Content">
+<g id="Success">
+<g id="Success icon">
+<rect x="155" y="162" width="80" height="80" rx="14" fill="#EBF1FF" />
+<g id="icon/check">
+<path id="Vector_2" d="M188.875 202L192.375 205.5L201.125 196.75" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
+</g>
+</g>
+<text id="已提交交易" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="25" font-weight="bold" letter-spacing="0em"><tspan x="132.5" y="286.5">已提交交易</tspan></text>
+<text id="正在等待网络确认" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="143" y="325.7">正在等待网络确认</tspan></text>
+<text id="0.10 ETH" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Manrope" font-size="32" font-weight="600" letter-spacing="0em"><tspan x="131.5" y="381.756">0.10 ETH</tspan></text>
+</g>
+<g id="Submission">
+<rect x="24" y="413" width="342" height="129" rx="16" fill="white" />
+<g id="网络">
+<text id="网络_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="42" y="445.7">网络</tspan></text>
+<text id="Ethereum" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="287" y="445.7">Ethereum</tspan></text>
+</g>
+<g id="接收地址">
+<text id="接收地址_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="42" y="482.7">接收地址</tspan></text>
+<text id="0x8A63…91B4" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="258" y="482.7">0x8A63…91B4</tspan></text>
+</g>
+<g id="状态">
+<text id="状态_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="42" y="519.7">状态</tspan></text>
+<text id="确认中" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="309" y="519.7">确认中</tspan></text>
+</g>
+</g>
+<g id="说明">
+<path d="M24 574C24 567.373 29.3726 562 36 562H354C360.627 562 366 567.373 366 574V596C366 602.627 360.627 608 354 608H36C29.3726 608 24 602.627 24 596V574Z" fill="#EBF1FF" />
+<text id="原型演示：未签名、未广播，不会改变钱包余额。" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="38" y="589.8">网络确认需要一些时间，可在交易记录中查看进度。</tspan></text>
+</g>
+<g id="action/查看交易记录">
+<rect x="24" y="628" width="342" height="52" rx="16" fill="#EBF1FF" />
+<text id="取消" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="150" y="660">查看交易记录</tspan></text>
+</g>
+</g>
+</g>
+<g id="Footer">
+<rect width="390" height="94" transform="translate(0 750)" fill="white" />
+<g id="action/返回首页">
+<rect x="24" y="764" width="342" height="52" rx="16" fill="#2457DB" />
+<text id="继续" fill="white" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="165" y="796">返回首页</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_4_50">
+<rect width="390" height="844" rx="28" fill="white" />
+</clipPath>
+</defs>
+</svg>

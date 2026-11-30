@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+<g id="确认备份／词位校验" clip-path="url(#clip0_125_568)">
+<g id="verify.verify.Screen">
+<path id="Vector" d="M362 0H28C12.536 0 0 12.536 0 28V816C0 831.464 12.536 844 28 844H362C377.464 844 390 831.464 390 816V28C390 12.536 377.464 0 362 0Z" fill="#F5F7FB" />
+<text id="9:41" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="24" y="27.8636">9:41</tspan></text>
+<text id="5G ▰" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="11" letter-spacing="0em"><tspan x="337" y="27.5">5G ▰</tspan></text>
+<g id="verify.back-backup">
+<path id="Vector_2" d="M42 59L34 67L42 75" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke="#14213D" />
+</g>
+<text id="创建钱包 · 3/3" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="13" font-weight="bold" letter-spacing="0em"><tspan x="24" y="115.727">创建钱包 · 3/3</tspan></text>
+<text id="确认你的备份" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="24" y="156.182">确认你的备份</tspan></text>
+<text id="请按提示填写对应位置的单词。" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="24" y="189.591">请按提示填写对应位置的单词。</tspan></text>
+<text id="第 3 个单词" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="24" y="251.591">第 3 个单词</tspan></text>
+<path id="Vector_3" d="M350 265H40C31.1634 265 24 272.163 24 281V305C24 313.837 31.1634 321 40 321H350C358.837 321 366 313.837 366 305V281C366 272.163 358.837 265 350 265Z" fill="white" />
+<text id="填写第 3 个单词" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="17" letter-spacing="0em"><tspan x="40" y="299.682">填写第 3 个单词</tspan></text>
+<text id="第 7 个单词" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="24" y="355.591">第 7 个单词</tspan></text>
+<path id="Vector_4" d="M350 369H40C31.1634 369 24 376.163 24 385V409C24 417.837 31.1634 425 40 425H350C358.837 425 366 417.837 366 409V385C366 376.163 358.837 369 350 369Z" fill="white" />
+<text id="填写第 7 个单词" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="17" letter-spacing="0em"><tspan x="40" y="403.682">填写第 7 个单词</tspan></text>
+<text id="第 11 个单词" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="24" y="459.591">第 11 个单词</tspan></text>
+<path id="Vector_5" d="M350 473H40C31.1634 473 24 480.163 24 489V513C24 521.837 31.1634 529 40 529H350C358.837 529 366 521.837 366 513V489C366 480.163 358.837 473 350 473Z" fill="white" />
+<text id="填写第 11 个单词" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="17" letter-spacing="0em"><tspan x="40" y="507.682">填写第 11 个单词</tspan></text>
+<path id="Vector_6" d="M350 584H40C31.1634 584 24 591.163 24 600V648C24 656.837 31.1634 664 40 664H350C358.837 664 366 656.837 366 648V600C366 591.163 358.837 584 350 584Z" fill="#EAF0FF" />
+<text id="请使用刚保存的备份" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="15" font-weight="bold" letter-spacing="0em"><tspan x="40" y="612.455">请使用刚保存的备份</tspan></text>
+<text id="确认单词顺序正确，之后才能完成创建。" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="13" letter-spacing="0em"><tspan x="40" y="638.727">确认单词顺序正确，之后才能完成创建。</tspan></text>
+<g id="verify.verify-review">
+<path id="Vector_7" d="M350 756H40C31.1634 756 24 763.163 24 772V792C24 800.837 31.1634 808 40 808H350C358.837 808 366 800.837 366 792V772C366 763.163 358.837 756 350 756Z" fill="#2457DB" />
+<text id="完成验证" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="bold" letter-spacing="0em"><tspan x="163" y="787.318">完成验证</tspan></text>
+</g>
+<path id="Vector_8" d="M259.5 823H130.5C129.119 823 128 824.119 128 825.5C128 826.881 129.119 828 130.5 828H259.5C260.881 828 262 826.881 262 825.5C262 824.119 260.881 823 259.5 823Z" fill="#14213D" />
+</g>
+</g>
+<defs>
+<clipPath id="clip0_125_568">
+<rect width="390" height="844" fill="white" />
+</clipPath>
+</defs>
+</svg>

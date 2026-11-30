@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" fill="none">
+<g id="备份助记词／系统分享说明" clip-path="url(#clip0_125_632)">
+<path id="Vector" d="M616 0H24C10.7452 0 0 10.7452 0 24V416C0 429.255 10.7452 440 24 440H616C629.255 440 640 429.255 640 416V24C640 10.7452 629.255 0 616 0Z" fill="#EAF0FA" />
+<text id="评审说明 · 原生系统接管" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="32" y="47.5909">评审说明 · 原生系统接管</tspan></text>
+<text id="打开系统分享面板" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="32" y="91.1818">打开系统分享面板</tspan></text>
+<text id="iOS：在系统分享中选择“备忘录”或其他支持的应用。" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="32" y="140.318">iOS：在系统分享中选择“备忘录”或其他支持的应用。</tspan></text>
+<text id="Android：选择已安装且能接收文本的笔记应用。" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="32" y="175.318">Android：选择已安装且能接收文本的笔记应用。</tspan></text>
+<text id="由用户确认保存；钱包不能保证目标应用始终出现。" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="32" y="225.318">由用户确认保存；钱包不能保证目标应用始终出现。</tspan></text>
+<text id="返回钱包后，仍需完成助记词校验。" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="32" y="260.318">返回钱包后，仍需完成助记词校验。</tspan></text>
+<text id="此说明不属于手机App界面，实际使用原生分享面板。" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="13" letter-spacing="0em"><tspan x="32" y="297.727">此说明不属于手机App界面，实际使用原生分享面板。</tspan></text>
+<g id="handoff.return">
+<path id="Vector_2" d="M296 339H48C39.1634 339 32 346.163 32 355V379C32 387.837 39.1634 395 48 395H296C304.837 395 312 387.837 312 379V355C312 346.163 304.837 339 296 339Z" fill="#2457DB" />
+<text id="已从分享返回" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="124" y="373.318">已从分享返回</tspan></text>
+</g>
+<g id="handoff.cancel">
+<path id="Vector_3" d="M592 339H344C335.163 339 328 346.163 328 355V379C328 387.837 335.163 395 344 395H592C600.837 395 608 387.837 608 379V355C608 346.163 600.837 339 592 339Z" fill="white" />
+<text id="取消 / 无可用笔记" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="404.5" y="373.318">取消 / 无可用笔记</tspan></text>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_125_632">
+<rect width="640" height="440" fill="white" />
+</clipPath>
+</defs>
+</svg>

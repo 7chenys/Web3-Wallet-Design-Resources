@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2270" height="200" viewBox="0 0 2270 200" fill="none">
+<g id="首次使用／交互说明" clip-path="url(#clip0_137_135)">
+<path id="Vector" d="M2250 0H20C8.9543 0 0 8.9543 0 20V180C0 191.046 8.9543 200 20 200H2250C2261.05 200 2270 191.046 2270 180V20C2270 8.9543 2261.05 0 2250 0Z" fill="white" />
+<text id="创建与备份 v3 · 密码可选 / 生物识别 / 复制与系统分享" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="28" y="47.1818">创建与备份 v3 · 密码可选 / 生物识别 / 复制与系统分享</tspan></text>
+<text id="命名 → 选择保护方式 → 备份助记词 → 随机词位校验 → 首页" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="19" letter-spacing="0em"><tspan x="28" y="87.4091">命名 → 选择保护方式 → 备份助记词 → 随机词位校验 → 首页</tspan></text>
+<text id="“稍后设置”仅跳过 App 锁；转账、查看或导出助记词仍需身份验证。无设备凭据时先设置设备锁屏或钱包密码。" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="28" y="125.318">“稍后设置”仅跳过 App 锁；转账、查看或导出助记词仍需身份验证。无设备凭据时先设置设备锁屏或钱包密码。</tspan></text>
+<text id="连线展示成功路径；取消、拒绝、设备凭据回退详见本地交互稿。系统验证与系统分享使用真实原生界面，不以自绘弹窗代替。" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="28" y="157.318">连线展示成功路径；取消、拒绝、设备凭据回退详见本地交互稿。系统验证与系统分享使用真实原生界面，不以自绘弹窗代替。</tspan></text>
+<text id="备份画板只有遮挡或无效占位词。复制/分享返回不代表备份完成。笔记应用由系统提供，可能云同步，仍需用户确认保存。" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="28" y="186.318">备份画板只有遮挡或无效占位词。复制/分享返回不代表备份完成。笔记应用由系统提供，可能云同步，仍需用户确认保存。</tspan></text>
+</g>
+<defs>
+<clipPath id="clip0_137_135">
+<rect width="2270" height="200" fill="white" />
+</clipPath>
+</defs>
+</svg>

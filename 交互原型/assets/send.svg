@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+<g id="发送／填写">
+<g clip-path="url(#clip0_4_34)">
+<rect width="390" height="844" rx="28" fill="#F5F7FB" />
+<g id="Status">
+<rect width="390" height="32" fill="#F5F7FB" />
+<text id="9:41" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Manrope" font-size="12" font-weight="600" letter-spacing="0em"><tspan x="24" y="20.596">9:41</tspan></text>
+<text id="5G   ▰" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="333" y="20.4">5G   ▰</tspan></text>
+</g>
+<g id="Header">
+<rect width="390" height="68" transform="translate(0 32)" fill="#F5F7FB" />
+<g id="返回">
+<g id="icon/back">
+<path id="Vector" d="M44.625 71.25L39.375 66L44.625 60.75" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#14213C" />
+</g>
+</g>
+<g id="Title">
+<text id="发送" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="72" y="65.2">发送</tspan></text>
+<text id="Account 1 · Ethereum" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="72" y="83.9">Account 1 · Ethereum</tspan></text>
+</g>
+</g>
+<g id="Viewport">
+<g id="Content">
+<g id="Field/发送资产">
+<text id="发送资产" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="24" y="125.8">发送资产</tspan></text>
+<g id="Input/发送资产">
+<rect x="24" y="138" width="342" height="56" rx="14" fill="white" />
+<text id="ETH" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="40" y="172.4">ETH</tspan></text>
+<g id="icon/down">
+<path id="Vector_2" d="M329 163.5L334 168.5L339 163.5" stroke-width="1.41667" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+</g>
+</g>
+<text id="可用余额 2.45 ETH" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="24" y="214.4">可用余额 2.45 ETH</tspan></text>
+</g>
+<g id="Field/收款地址">
+<text id="收款地址" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="24" y="251.8">收款地址</tspan></text>
+<g id="Input/收款地址">
+<rect x="24" y="264" width="342" height="56" rx="14" fill="white" />
+<text id="0x8A63…91B4" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="40" y="298.4">0x8A63…91B4</tspan></text>
+<g id="icon/scan">
+<path id="Vector_3" d="M330.667 284.5H326.5V288.667M337.333 284.5H341.5V288.667M326.5 295.333V299.5H330.667M341.5 295.333V299.5H337.333M329.833 292H338.167" stroke-width="1.41667" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+</g>
+</g>
+</g>
+<g id="Amount">
+<rect x="24" y="340" width="342" height="152" rx="16" fill="white" />
+<g id="发送数量">
+<text id="发送数量_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="42" y="372.7">发送数量</tspan></text>
+<text id="最大" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="322" y="372.7">最大</tspan></text>
+</g>
+<text id="0.10" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Manrope" font-size="40" font-weight="600" letter-spacing="0em"><tspan x="42" y="431.32">0.10</tspan></text>
+<g id="ETH_2">
+<text id="ETH_3" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="42" y="469.7">ETH</tspan></text>
+<text id="≈ $345.06" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="261" y="469.7">≈ 345.06 USD</tspan></text>
+</g>
+</g>
+<g id="说明">
+<path d="M24 524C24 517.373 29.3726 512 36 512H354C360.627 512 366 517.373 366 524V546C366 552.627 360.627 558 354 558H36C29.3726 558 24 552.627 24 546V524Z" fill="#EBF1FF" />
+<text id="请确认收款方支持 Ethereum 网络。" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="38" y="539.8">请确认收款方支持 Ethereum 网络。</tspan></text>
+</g>
+</g>
+</g>
+<g id="Footer">
+<rect width="390" height="94" transform="translate(0 750)" fill="white" />
+<g id="action/下一步">
+<rect x="24" y="764" width="342" height="52" rx="16" fill="#2457DB" />
+<text id="继续" fill="white" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="172.5" y="796">下一步</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_4_34">
+<rect width="390" height="844" rx="28" fill="white" />
+</clipPath>
+</defs>
+</svg>

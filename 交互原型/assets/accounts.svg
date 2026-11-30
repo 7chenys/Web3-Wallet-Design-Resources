@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+<g id="钱包与账户／管理">
+<g clip-path="url(#clip0_4_26)">
+<rect width="390" height="844" rx="28" fill="#F5F7FB" />
+<g id="Status">
+<rect width="390" height="32" fill="#F5F7FB" />
+<text id="9:41" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Manrope" font-size="12" font-weight="600" letter-spacing="0em"><tspan x="24" y="20.596">9:41</tspan></text>
+<text id="5G   ▰" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="333" y="20.4">5G   ▰</tspan></text>
+</g>
+<g id="Header">
+<rect width="390" height="68" transform="translate(0 32)" fill="#F5F7FB" />
+<g id="返回">
+<g id="icon/back">
+<path id="Vector" d="M44.625 71.25L39.375 66L44.625 60.75" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#14213C" />
+</g>
+</g>
+<g id="Title">
+<text id="钱包与账户" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="72" y="65.2">钱包与账户</tspan></text>
+<text id="2 个钱包 · 3 个账户" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="72" y="83.9">2 个钱包 · 3 个账户</tspan></text>
+</g>
+</g>
+<g id="Viewport">
+<g id="Content">
+<g id="Search accounts">
+<path d="M24 124C24 117.373 29.3726 112 36 112H354C360.627 112 366 117.373 366 124V147C366 153.627 360.627 159 354 159H36C29.3726 159 24 153.627 24 147V124Z" fill="white" />
+<g id="icon/search">
+<path id="Vector_2" d="M50.75 134.375C50.75 137.067 48.5674 139.25 45.875 139.25C43.1826 139.25 41 137.067 41 134.375C41 131.683 43.1826 129.5 45.875 129.5C48.5674 129.5 50.75 131.683 50.75 134.375Z" stroke-width="1.275" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+<path id="Vector_3" d="M50 138.5L53.75 142.25" stroke-width="1.275" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+</g>
+<text id="搜索钱包或账户" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="66" y="140.7">搜索钱包或账户</tspan></text>
+</g>
+<g id="主钱包">
+<text id="主钱包_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="24" y="198.8">主钱包</tspan></text>
+<g id="助记词钱包">
+<rect x="291" y="179" width="75" height="26" rx="13" fill="#EBF1FF" />
+<text id="助记词钱包_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" font-weight="500" letter-spacing="0em"><tspan x="301" y="196.4">助记词钱包</tspan></text>
+</g>
+</g>
+<g id="主钱包账户">
+<rect x="24" y="225" width="342" height="239" rx="16" fill="white" />
+<g id="account/Account 1">
+<g id="Avatar">
+<rect x="38" y="254.5" width="40" height="40" rx="14" fill="#EBF1FF" />
+<g id="icon/wallet">
+<path id="Vector_4" d="M52.75 268.375H63.25C64.6997 268.375 65.875 269.55 65.875 271V278.875C65.875 280.325 64.6997 281.5 63.25 281.5H52.75C51.3003 281.5 50.125 280.325 50.125 278.875V271C50.125 269.55 51.3003 268.375 52.75 268.375Z" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
+<path id="Vector_5" d="M50.125 271.875H65.875M61.5 276.25H65.875" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
+<path id="Vector_6" d="M62.025 276.25C62.025 276.54 61.7899 276.775 61.5 276.775C61.21 276.775 60.975 276.54 60.975 276.25C60.975 275.96 61.21 275.725 61.5 275.725C61.7899 275.725 62.025 275.96 62.025 276.25Z" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
+</g>
+</g>
+<g id="Account 1">
+<text id="Account 1_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="88" y="270">Account 1</tspan></text>
+<text id="0x71C7…976F" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="88" y="291.8">0x71C7…976F</tspan></text>
+</g>
+<text id="✓" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="273" y="281.7">✓</tspan></text>
+</g>
+<text id="$12,846.52" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="38" y="323.8">12,846.52 USD</tspan></text>
+<rect id="Divider" x="38" y="328" width="314" height="1" fill="#E4E9F1" />
+<g id="account/Account 2">
+<g id="Avatar_2">
+<rect x="38" y="344.5" width="40" height="40" rx="14" fill="#F5F7FB" />
+<g id="icon/wallet_2">
+<path id="Vector_7" d="M52.75 358.375H63.25C64.6997 358.375 65.875 359.55 65.875 361V368.875C65.875 370.325 64.6997 371.5 63.25 371.5H52.75C51.3003 371.5 50.125 370.325 50.125 368.875V361C50.125 359.55 51.3003 358.375 52.75 358.375Z" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+<path id="Vector_8" d="M50.125 361.875H65.875M61.5 366.25H65.875" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+<path id="Vector_9" d="M62.025 366.25C62.025 366.54 61.7899 366.775 61.5 366.775C61.21 366.775 60.975 366.54 60.975 366.25C60.975 365.96 61.21 365.725 61.5 365.725C61.7899 365.725 62.025 365.96 62.025 366.25Z" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+</g>
+</g>
+<g id="Account 2">
+<text id="Account 2_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="88" y="360">Account 2</tspan></text>
+<text id="0x4D20…81a2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="88" y="381.8">0x4D20…81a2</tspan></text>
+</g>
+<text id="+" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="273" y="371.7">+</tspan></text>
+</g>
+<text id="$0.00" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="38" y="413.8">0.00 USD</tspan></text>
+<rect id="Divider_2" x="38" y="418" width="314" height="1" fill="#E4E9F1" />
+<g id="action/添加账户">
+<g id="icon/plus">
+<path id="Vector_10" d="M47 435.25V445.75M41.75 440.5H52.25" stroke-width="1.275" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
+</g>
+<text id="添加账户" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="64" y="445.7">添加账户</tspan></text>
+</g>
+</g>
+<g id="导入的钱包">
+<text id="导入的钱包_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="24" y="503.3">导入的钱包</tspan></text>
+</g>
+<g id="Imported wallet">
+<rect x="24" y="529" width="342" height="75" rx="16" fill="white" />
+<g id="Wallet">
+<rect x="38" y="546.5" width="40" height="40" rx="14" fill="#EBF1FF" />
+<g id="icon/wallet_3">
+<path id="Vector_11" d="M52.75 560.375H63.25C64.6997 560.375 65.875 561.55 65.875 563V570.875C65.875 572.325 64.6997 573.5 63.25 573.5H52.75C51.3003 573.5 50.125 572.325 50.125 570.875V563C50.125 561.55 51.3003 560.375 52.75 560.375Z" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
+<path id="Vector_12" d="M50.125 563.875H65.875M61.5 568.25H65.875" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
+<path id="Vector_13" d="M62.025 568.25C62.025 568.54 61.7899 568.775 61.5 568.775C61.21 568.775 60.975 568.54 60.975 568.25C60.975 567.96 61.21 567.725 61.5 567.725C61.7899 567.725 62.025 567.96 62.025 568.25Z" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
+</g>
+</g>
+<g id="观察钱包">
+<text id="观察钱包_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="90" y="562">观察钱包</tspan></text>
+<text id="仅查看 · 0x9B3e…4c10" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="90" y="583.8">仅查看 · 0x9B3e…4c10</tspan></text>
+</g>
+<g id="icon/chevron">
+<path id="Vector_14" d="M333 562.5L337 566.5L333 570.5" stroke-width="1.13333" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+</g>
+</g>
+<g id="Hardware future">
+<g id="icon/device">
+<path id="Vector_15" d="M34 649.5H38C39.6569 649.5 41 650.843 41 652.5V666.5C41 668.157 39.6569 669.5 38 669.5H34C32.3431 669.5 31 668.157 31 666.5V652.5C31 650.843 32.3431 649.5 34 649.5Z" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+<path id="Vector_16" d="M34 653.5H38M34 657.5H38" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+<path id="Vector_17" d="M37 664.5C37 665.052 36.5523 665.5 36 665.5C35.4477 665.5 35 665.052 35 664.5C35 663.948 35.4477 663.5 36 663.5C36.5523 663.5 37 663.948 37 664.5Z" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+</g>
+<g id="硬件钱包">
+<text id="硬件钱包_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="58" y="655">硬件钱包</tspan></text>
+<text id="未来支持设备连接与签名" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="58" y="676.8">未来支持设备连接与签名</tspan></text>
+</g>
+<g id="规划中">
+<rect x="293" y="646.5" width="53" height="26" rx="13" fill="#EBF1FF" />
+<text id="规划中_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" font-weight="500" letter-spacing="0em"><tspan x="303" y="663.9">规划中</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<g id="Footer">
+<rect width="390" height="94" transform="translate(0 750)" fill="white" />
+<g id="action/添加钱包">
+<rect x="24" y="764" width="342" height="52" rx="16" fill="#2457DB" />
+<text id="继续" fill="white" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="165" y="796">添加钱包</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_4_26">
+<rect width="390" height="844" rx="28" fill="white" />
+</clipPath>
+</defs>
+</svg>

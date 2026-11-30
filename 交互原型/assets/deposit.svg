@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+<g id="充值／选择方式">
+<g clip-path="url(#clip0_4_74)">
+<rect width="390" height="844" rx="28" fill="#F5F7FB" />
+<g id="Status">
+<rect width="390" height="32" fill="#F5F7FB" />
+<text id="9:41" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Manrope" font-size="12" font-weight="600" letter-spacing="0em"><tspan x="24" y="20.596">9:41</tspan></text>
+<text id="5G   ▰" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="333" y="20.4">5G   ▰</tspan></text>
+</g>
+<g id="Header">
+<rect width="390" height="68" transform="translate(0 32)" fill="#F5F7FB" />
+<g id="返回">
+<g id="icon/back">
+<path id="Vector" d="M44.625 71.25L39.375 66L44.625 60.75" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#14213C" />
+</g>
+</g>
+<g id="Title">
+<text id="充值" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="72" y="73.2">充值</tspan></text>
+</g>
+</g>
+<g id="Viewport">
+<g id="Content">
+<g id="Recharge availability">
+<g id="充值_2">
+<rect x="155" y="182" width="80" height="80" rx="14" fill="#EBF1FF" />
+<g id="icon/plus">
+<path id="Vector_2" d="M195 215.875V228.125M188.875 222H201.125" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
+</g>
+</g>
+<text id="充值服务暂未开放" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="22" font-weight="bold" letter-spacing="0em"><tspan x="107" y="302.8">充值服务暂未开放</tspan></text>
+<text id="你仍可从交易所或其他钱包转入资产。" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="40" y="340.7">你仍可从交易所或其他钱包转入资产。</tspan></text>
+</g>
+<g id="action/通过链上接收">
+<rect x="24" y="365" width="342" height="52" rx="16" fill="#EBF1FF" />
+<text id="取消" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="150" y="397">通过链上接收</tspan></text>
+</g>
+<g id="说明">
+<path d="M24 449C24 442.373 29.3726 437 36 437H354C360.627 437 366 442.373 366 449V471C366 477.627 360.627 483 354 483H36C29.3726 483 24 477.627 24 471V449Z" fill="#EBF1FF" />
+<text id="接收前，请核对币种、网络和收款地址。" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="38" y="464.8">接收前，请核对币种、网络和收款地址。</tspan></text>
+</g>
+</g>
+</g>
+<g id="Footer">
+<rect width="390" height="94" transform="translate(0 750)" fill="white" />
+<g id="action/返回首页">
+<rect x="24" y="764" width="342" height="52" rx="16" fill="#2457DB" />
+<text id="继续" fill="white" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="165" y="796">返回首页</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_4_74">
+<rect width="390" height="844" rx="28" fill="white" />
+</clipPath>
+</defs>
+</svg>

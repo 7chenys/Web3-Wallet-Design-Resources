@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+<g id="设置／偏好与安全">
+<g clip-path="url(#clip0_4_82)">
+<rect width="390" height="844" rx="28" fill="#F5F7FB" />
+<g id="Status">
+<rect width="390" height="32" fill="#F5F7FB" />
+<text id="9:41" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Manrope" font-size="12" font-weight="600" letter-spacing="0em"><tspan x="24" y="20.596">9:41</tspan></text>
+<text id="5G   ▰" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="333" y="20.4">5G   ▰</tspan></text>
+</g>
+<g id="Header">
+<rect width="390" height="68" transform="translate(0 32)" fill="#F5F7FB" />
+<g id="返回">
+<g id="icon/back">
+<path id="Vector" d="M44.625 71.25L39.375 66L44.625 60.75" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#14213C" />
+</g>
+</g>
+<g id="Title">
+<text id="设置" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="72" y="73.2">设置</tspan></text>
+</g>
+</g>
+<g id="Viewport">
+<g id="Content">
+<g id="偏好设置">
+<text id="偏好设置_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="24" y="131.3">偏好设置</tspan></text>
+</g>
+<g id="偏好设置_3">
+<rect x="24" y="157" width="342" height="169" rx="16" fill="white" />
+<g id="计价货币">
+<text id="计价货币_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="40" y="201.1">计价货币</tspan></text>
+<g id="Value">
+<text id="USD" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="302" y="200.3">USD</tspan></text>
+<g id="icon/chevron">
+<path id="Vector_2" d="M340 191.5L344 195.5L340 199.5" stroke-width="1.13333" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+</g>
+</g>
+</g>
+<rect id="Divider" x="40" y="218" width="310" height="1" fill="#E4E9F1" />
+<g id="语言">
+<text id="语言_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="40" y="247.1">语言</tspan></text>
+<g id="Value_2">
+<text id="简体中文" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="278" y="246.3">简体中文</tspan></text>
+<g id="icon/chevron_2">
+<path id="Vector_3" d="M340 237.5L344 241.5L340 245.5" stroke-width="1.13333" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+</g>
+</g>
+</g>
+<rect id="Divider_2" x="40" y="264" width="310" height="1" fill="#E4E9F1" />
+<g id="外观">
+<text id="外观_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="40" y="293.1">外观</tspan></text>
+<g id="Value_3">
+<text id="浅色" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="302" y="292.3">浅色</tspan></text>
+<g id="icon/chevron_3">
+<path id="Vector_4" d="M340 283.5L344 287.5L340 291.5" stroke-width="1.13333" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+</g>
+</g>
+</g>
+</g>
+<g id="安全">
+<text id="安全_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="24" y="365.3">安全</tspan></text>
+</g>
+<g id="安全_3">
+<rect x="24" y="391" width="342" height="123" rx="16" fill="white" />
+<g id="生物识别解锁">
+<text id="生物识别解锁_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="40" y="435.1">生物识别解锁</tspan></text>
+<g id="Value_4">
+<text id="已开启" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="290" y="434.3">已开启</tspan></text>
+<g id="icon/chevron_4">
+<path id="Vector_5" d="M340 425.5L344 429.5L340 433.5" stroke-width="1.13333" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+</g>
+</g>
+</g>
+<rect id="Divider_3" x="40" y="452" width="310" height="1" fill="#E4E9F1" />
+<g id="自动锁定">
+<text id="自动锁定_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="40" y="481.1">自动锁定</tspan></text>
+<g id="Value_5">
+<text id="5 分钟" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="292" y="480.3">5 分钟</tspan></text>
+<g id="icon/chevron_5">
+<path id="Vector_6" d="M340 471.5L344 475.5L340 479.5" stroke-width="1.13333" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+</g>
+</g>
+</g>
+</g>
+<g id="action/钱包管理">
+<rect x="24" y="534" width="342" height="75" rx="16" fill="white" />
+<g id="icon/wallet">
+<path id="Vector_7" d="M45.5 565.083H56.5C58.0188 565.083 59.25 566.315 59.25 567.833V576.083C59.25 577.602 58.0188 578.833 56.5 578.833H45.5C43.9812 578.833 42.75 577.602 42.75 576.083V567.833C42.75 566.315 43.9812 565.083 45.5 565.083Z" stroke-width="1.55833" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
+<path id="Vector_8" d="M42.75 568.75H59.25M54.6667 573.333H59.25" stroke-width="1.55833" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
+<path id="Vector_9" d="M55.2167 573.333C55.2167 573.637 54.9705 573.883 54.6667 573.883C54.3629 573.883 54.1167 573.637 54.1167 573.333C54.1167 573.029 54.3629 572.783 54.6667 572.783C54.9705 572.783 55.2167 573.029 55.2167 573.333Z" stroke-width="1.55833" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
+</g>
+<g id="钱包与账户">
+<text id="钱包与账户_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="74" y="567">钱包与账户</tspan></text>
+<text id="管理当前设备中的钱包" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="74" y="588.8">管理当前设备中的钱包</tspan></text>
+</g>
+<g id="icon/chevron_6">
+<path id="Vector_10" d="M332 567.5L336 571.5L332 575.5" stroke-width="1.13333" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+</g>
+</g>
+<g id="About">
+<text id="Web3 Wallet · v0.1 原型" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="134" y="642.8">HD Wallet · v0.1 原型</tspan></text>
+<text id="Android / iOS 共用界面" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="137.5" y="665.4">Android / iOS 共用界面</tspan></text>
+</g>
+</g>
+</g>
+<g id="Footer">
+<rect width="390" height="94" transform="translate(0 750)" fill="white" />
+<g id="action/完成">
+<rect x="24" y="764" width="342" height="52" rx="16" fill="#2457DB" />
+<text id="继续" fill="white" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="180" y="796">完成</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_4_82">
+<rect width="390" height="844" rx="28" fill="white" />
+</clipPath>
+</defs>
+</svg>

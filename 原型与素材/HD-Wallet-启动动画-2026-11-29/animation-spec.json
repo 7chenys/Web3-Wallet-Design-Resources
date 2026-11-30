@@ -1,0 +1,20 @@
+{
+  "resolution": [
+    780,
+    1688
+  ],
+  "fps": 60,
+  "durationSeconds": 7.5,
+  "copy": {
+    "start": 1.0,
+    "duration": 0.8
+  },
+  "buttons": {
+    "start": 3.5,
+    "duration": 0.6,
+    "offsetDesignPx": 250
+  },
+  "source": "Figma 2x PNG exports; frame nodes 106:118, 109:159, 106:130",
+  "figmaPrototype": "https://www.figma.com/proto/iWUdkoDquLaltEkbp3w2oL?node-id=106-118&starting-point-node-id=106%3A118&scaling=scale-down",
+  "review": "Design animation only; no native wallet functions executed."
+}

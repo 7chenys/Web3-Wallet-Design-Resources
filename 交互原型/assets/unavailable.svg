@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+<g id="保护方式／设备验证不可用" clip-path="url(#clip0_125_258)">
+<g id="unavailable.unavailable.Screen">
+<path id="Vector" d="M362 0H28C12.536 0 0 12.536 0 28V816C0 831.464 12.536 844 28 844H362C377.464 844 390 831.464 390 816V28C390 12.536 377.464 0 362 0Z" fill="#F5F7FB" />
+<text id="9:41" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="24" y="27.8636">9:41</tspan></text>
+<text id="5G ▰" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="11" letter-spacing="0em"><tspan x="337" y="27.5">5G ▰</tspan></text>
+<g id="unavailable.back-security">
+<path id="Vector_2" d="M42 59L34 67L42 75" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke="#14213D" />
+</g>
+<text id="安全设置" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="13" font-weight="bold" letter-spacing="0em"><tspan x="24" y="115.727">安全设置</tspan></text>
+<text id="先设置一种验证方式" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="24" y="156.182">先设置一种验证方式</tspan></text>
+<text id="你的设备尚未配置可用的身份验证。" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="24" y="189.591">你的设备尚未配置可用的身份验证。</tspan></text>
+<path id="Vector_3" d="M350 262H40C31.1634 262 24 269.163 24 278V348C24 356.837 31.1634 364 40 364H350C358.837 364 366 356.837 366 348V278C366 269.163 358.837 262 350 262Z" fill="#EAF0FF" />
+<text id="这一步用于保护钱包资产" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="15" font-weight="bold" letter-spacing="0em"><tspan x="40" y="290.455">这一步用于保护钱包资产</tspan></text>
+<text id="请选择设备锁屏验证，或设置钱包密码。" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="13" letter-spacing="0em"><tspan x="40" y="316.727">请选择设备锁屏验证，或设置钱包密码。</tspan></text>
+<text id="配置完成后即可继续。" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="13" letter-spacing="0em"><tspan x="40" y="338.727">配置完成后即可继续。</tspan></text>
+<g id="unavailable.device-settings">
+<path id="Vector_4" d="M350 548H40C31.1634 548 24 555.163 24 564V584C24 592.837 31.1634 600 40 600H350C358.837 600 366 592.837 366 584V564C366 555.163 358.837 548 350 548Z" fill="#2457DB" />
+<text id="前往系统设置" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="bold" letter-spacing="0em"><tspan x="147" y="579.318">前往系统设置</tspan></text>
+</g>
+<g id="unavailable.go:password">
+<path id="Vector_5" d="M350 614H40C31.1634 614 24 621.163 24 630V650C24 658.837 31.1634 666 40 666H350C358.837 666 366 658.837 366 650V630C366 621.163 358.837 614 350 614Z" fill="white" stroke="#DFE6F3" />
+<text id="设置钱包密码" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="bold" letter-spacing="0em"><tspan x="147" y="645.318">设置钱包密码</tspan></text>
+</g>
+<g id="unavailable.go:security">
+<text id="返回选择" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="bold" letter-spacing="0em"><tspan x="163" y="777.318">返回选择</tspan></text>
+</g>
+<path id="Vector_6" d="M259.5 823H130.5C129.119 823 128 824.119 128 825.5C128 826.881 129.119 828 130.5 828H259.5C260.881 828 262 826.881 262 825.5C262 824.119 260.881 823 259.5 823Z" fill="#14213D" />
+</g>
+</g>
+<defs>
+<clipPath id="clip0_125_258">
+<rect width="390" height="844" fill="white" />
+</clipPath>
+</defs>
+</svg>

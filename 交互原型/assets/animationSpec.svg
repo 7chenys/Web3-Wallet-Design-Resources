@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="132" viewBox="0 0 860 132" fill="none">
+<g id="启动／交互说明" clip-path="url(#clip0_120_144)">
+<path id="Vector" d="M842 0H18C8.05887 0 0 8.05887 0 18V114C0 123.941 8.05887 132 18 132H842C851.941 132 860 123.941 860 114V18C860 8.05887 851.941 0 842 0Z" fill="white" />
+<path id="Vector_2" d="M34 48C41.732 48 48 41.732 48 34C48 26.268 41.732 20 34 20C26.268 20 20 26.268 20 34C20 41.732 26.268 48 34 48Z" fill="#2457DB" />
+<path id="Vector_3" d="M30 27L40 34L30 41V27Z" fill="white" />
+<text id="Review.Heading" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" font-weight="bold" letter-spacing="0em"><tspan x="60" y="40.5">启动动画 · 两种文案入场方案</tspan></text>
+<text id="Review.Timing" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="24" y="77.3182">0.5 秒文案渐入 → 2.5 秒按钮滑入 · 淡入 0.8 秒 / 滑入 0.6 秒</tspan></text>
+<text id="Review.Play" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em" text-decoration="underline"><tspan x="24" y="110.591"><a href="https://www.figma.com/proto/iWUdkoDquLaltEkbp3w2oL?node-id=119-184&amp;starting-point-node-id=119%3A184&amp;scaling=scale-down&amp;content-scaling=fixed">播放方案 A ↗</a></tspan></text>
+<text id="Review.Hint" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="180" y="110.591">左起：B 上移错峰、A 原淡入、文案呈现稿 · 图标与名称固定</tspan></text>
+</g>
+<defs>
+<clipPath id="clip0_120_144">
+<rect width="860" height="132" fill="white" />
+</clipPath>
+</defs>
+</svg>

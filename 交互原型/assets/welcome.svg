@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+<g id="启动／欢迎" clip-path="url(#clip0_106_130)">
+<path id="Canvas" d="M362 0H28C12.536 0 0 12.536 0 28V816C0 831.464 12.536 844 28 844H362C377.464 844 390 831.464 390 816V28C390 12.536 377.464 0 362 0Z" fill="#F5F7FB" />
+<text id="Time" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="24" y="27.8636">9:41</tspan></text>
+<text id="Signal" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="11" letter-spacing="0em"><tspan x="337" y="27.5">5G ▰</tspan></text>
+<g id="Wallet-Mark">
+<path id="Mark-plate" d="M213 178H177C162.641 178 151 189.641 151 204V240C151 254.359 162.641 266 177 266H213C227.359 266 239 254.359 239 240V204C239 189.641 227.359 178 213 178Z" fill="#2457DB" />
+<path id="Vector" d="M174 206H212C213.326 206 214.598 206.527 215.536 207.464C216.473 208.402 217 209.674 217 211V238C217 239.326 216.473 240.598 215.536 241.536C214.598 242.473 213.326 243 212 243H178C176.674 243 175.402 242.473 174.464 241.536C173.527 240.598 173 239.326 173 238V202C173 200.674 173.527 199.402 174.464 198.464C175.402 197.527 176.674 197 178 197H208" stroke-width="3" stroke-linecap="round" stroke="white" />
+<path id="Vector_2" d="M203 218H217V231H203C201.276 231 199.623 230.315 198.404 229.096C197.185 227.877 196.5 226.224 196.5 224.5C196.5 222.776 197.185 221.123 198.404 219.904C199.623 218.685 201.276 218 203 218Z" fill="white" />
+<path id="Vector_3" d="M204 226.2C204.939 226.2 205.7 225.439 205.7 224.5C205.7 223.561 204.939 222.8 204 222.8C203.061 222.8 202.3 223.561 202.3 224.5C202.3 225.439 203.061 226.2 204 226.2Z" fill="#2457DB" />
+</g>
+<text id="14.Brand" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="30" font-weight="bold" letter-spacing="0em"><tspan x="123.091" y="308.909">HD Wallet</tspan></text>
+<text id="14.Title" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="86.5" y="365.227">你的资产，由你掌握</tspan></text>
+<text id="14.Subtitle1" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="15" letter-spacing="0em"><tspan x="112.5" y="401.455">一个钱包，管理多链资产</tspan></text>
+<text id="14.Subtitle2" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="15" letter-spacing="0em"><tspan x="97.5" y="427.455">发送、接收与兑换，随时完成</tspan></text>
+<g id="14.Create">
+<path id="14.Create-bg" d="M350 652H40C31.1634 652 24 659.163 24 668V688C24 696.837 31.1634 704 40 704H350C358.837 704 366 696.837 366 688V668C366 659.163 358.837 652 350 652Z" fill="#2457DB" />
+<text id="14.Create-label" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="bold" letter-spacing="0em"><tspan x="163" y="683.318">创建钱包</tspan></text>
+</g>
+<g id="14.Restore">
+<path id="14.Restore-bg" d="M350 718H40C31.1634 718 24 725.163 24 734V754C24 762.837 31.1634 770 40 770H350C358.837 770 366 762.837 366 754V734C366 725.163 358.837 718 350 718Z" fill="white" stroke="#E4E9F2" />
+<text id="14.Restore-label" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="bold" letter-spacing="0em"><tspan x="162.5" y="749.318">导入钱包</tspan></text>
+</g>
+<text id="14.Note" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="159" y="796.864">私钥由你保管</tspan></text>
+<path id="Home-Indicator" d="M259.5 823H130.5C129.119 823 128 824.119 128 825.5C128 826.881 129.119 828 130.5 828H259.5C260.881 828 262 826.881 262 825.5C262 824.119 260.881 823 259.5 823Z" fill="#14213D" />
+</g>
+<defs>
+<clipPath id="clip0_106_130">
+<rect width="390" height="844" fill="white" />
+</clipPath>
+</defs>
+</svg>

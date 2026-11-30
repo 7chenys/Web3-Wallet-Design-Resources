@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+<g id="兑换／填写">
+<g clip-path="url(#clip0_4_66)">
+<rect width="390" height="844" rx="28" fill="#F5F7FB" />
+<g id="Status">
+<rect width="390" height="32" fill="#F5F7FB" />
+<text id="9:41" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Manrope" font-size="12" font-weight="600" letter-spacing="0em"><tspan x="24" y="20.596">9:41</tspan></text>
+<text id="5G   ▰" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="333" y="20.4">5G   ▰</tspan></text>
+</g>
+<g id="Header">
+<rect width="390" height="68" transform="translate(0 32)" fill="#F5F7FB" />
+<g id="返回">
+<g id="icon/back">
+<path id="Vector" d="M44.625 71.25L39.375 66L44.625 60.75" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#14213C" />
+</g>
+</g>
+<g id="Title">
+<text id="兑换" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="72" y="65.2">兑换</tspan></text>
+<text id="Account 1 · Ethereum" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="72" y="83.9">Account 1 · Ethereum</tspan></text>
+</g>
+</g>
+<g id="Viewport">
+<g id="Content">
+<g id="支付">
+<rect x="24" y="112" width="342" height="150" rx="18" fill="white" />
+<g id="支付_2">
+<text id="支付_3" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="42" y="144.7">支付</tspan></text>
+<text id="ETH" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="322" y="144.7">ETH</tspan></text>
+</g>
+<text id="0.10" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Manrope" font-size="36" font-weight="600" letter-spacing="0em"><tspan x="42" y="201.288">0.10</tspan></text>
+<text id="可用 2.45 ETH" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="42" y="239.8">可用 2.45 ETH</tspan></text>
+</g>
+<g id="预计获得">
+<rect x="24" y="282" width="342" height="150" rx="18" fill="white" />
+<g id="预计获得_2">
+<text id="预计获得_3" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="42" y="314.7">预计获得</tspan></text>
+<text id="USDC" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="313" y="314.7">USDC</tspan></text>
+</g>
+<text id="343.68" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Manrope" font-size="36" font-weight="600" letter-spacing="0em"><tspan x="42" y="371.288">343.68</tspan></text>
+<text id="与支付资产位于同一网络" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="42" y="409.8">与支付资产位于同一网络</tspan></text>
+</g>
+<g id="Quote">
+<rect x="24" y="452" width="342" height="156" rx="16" fill="#EBF1FF" />
+<g id="参考汇率">
+<text id="参考汇率_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="40" y="482.7">参考汇率</tspan></text>
+<text id="1 ETH ≈ 3,436.80 USDC" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="205" y="482.7">1 ETH ≈ 3,436.80 USDC</tspan></text>
+</g>
+<g id="滑点容差">
+<text id="滑点容差_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="40" y="517.7">滑点容差</tspan></text>
+<text id="0.5%" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="319" y="517.7">0.5%</tspan></text>
+</g>
+<g id="最少获得">
+<text id="最少获得_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="40" y="552.7">最少获得</tspan></text>
+<text id="341.96 USDC" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="271" y="552.7">341.96 USDC</tspan></text>
+</g>
+<g id="预计网络费">
+<text id="预计网络费_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="40" y="587.7">预计网络费</tspan></text>
+<text id="0.0004 ETH" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="280" y="587.7">0.0004 ETH</tspan></text>
+</g>
+</g>
+<text id="示例报价 · 仅演示兑换流程" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="24" y="640.4">最终到账金额以实际成交为准</tspan></text>
+</g>
+</g>
+<g id="Footer">
+<rect width="390" height="94" transform="translate(0 750)" fill="white" />
+<g id="action/确认兑换 · 演示">
+<rect x="24" y="764" width="342" height="52" rx="16" fill="#2457DB" />
+<text id="继续" fill="white" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="165" y="796">确认兑换</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_4_66">
+<rect width="390" height="844" rx="28" fill="white" />
+</clipPath>
+</defs>
+</svg>

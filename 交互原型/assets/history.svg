@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+<g id="交易记录／列表">
+<g clip-path="url(#clip0_4_90)">
+<rect width="390" height="844" rx="28" fill="#F5F7FB" />
+<g id="Status">
+<rect width="390" height="32" fill="#F5F7FB" />
+<text id="9:41" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Manrope" font-size="12" font-weight="600" letter-spacing="0em"><tspan x="24" y="20.596">9:41</tspan></text>
+<text id="5G   ▰" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="333" y="20.4">5G   ▰</tspan></text>
+</g>
+<g id="Header">
+<rect width="390" height="68" transform="translate(0 32)" fill="#F5F7FB" />
+<g id="返回">
+<g id="icon/back">
+<path id="Vector" d="M44.625 71.25L39.375 66L44.625 60.75" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#14213C" />
+</g>
+</g>
+<g id="Title">
+<text id="交易记录" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="72" y="65.2">交易记录</tspan></text>
+<text id="Account 1 · 示例记录" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="72" y="83.9">Account 1 · 交易记录</tspan></text>
+</g>
+</g>
+<g id="Viewport">
+<g id="Content">
+<g id="History filters">
+<g id="全部">
+<rect x="24" y="112" width="42" height="26" rx="13" fill="#2457DB" />
+<text id="全部_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" font-weight="500" letter-spacing="0em"><tspan x="34" y="129.4">全部</tspan></text>
+</g>
+<g id="发送">
+<rect x="74" y="112" width="42" height="26" rx="13" fill="white" />
+<text id="发送_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" font-weight="500" letter-spacing="0em"><tspan x="84" y="129.4">发送</tspan></text>
+</g>
+<g id="接收">
+<rect x="124" y="112" width="42" height="26" rx="13" fill="white" />
+<text id="接收_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" font-weight="500" letter-spacing="0em"><tspan x="134" y="129.4">接收</tspan></text>
+</g>
+<g id="兑换">
+<rect x="174" y="112" width="42" height="26" rx="13" fill="white" />
+<text id="兑换_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" font-weight="500" letter-spacing="0em"><tspan x="184" y="129.4">兑换</tspan></text>
+</g>
+</g>
+<g id="今天">
+<text id="今天_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="24" y="177.3">今天</tspan></text>
+</g>
+<g id="Today">
+<rect x="24" y="203" width="342" height="180" rx="16" fill="white" />
+<g id="Transaction/发送 ETH">
+<g id="发送 ETH">
+<rect x="38" y="234.5" width="40" height="40" rx="14" fill="#EBF1FF" />
+<g id="icon/send">
+<path id="Vector_2" d="M53.625 258.875L62.375 250.125M62.375 258.875V250.125H53.625" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
+</g>
+</g>
+<g id="发送 ETH_2">
+<text id="发送 ETH_3" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="88" y="250">发送 ETH</tspan></text>
+<text id="10:28 · Ethereum" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="88" y="271.8">10:28 · Ethereum</tspan></text>
+</g>
+<g id="Amount and status">
+<text id="−0.10 ETH" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="290" y="249.7">−0.10 ETH</tspan></text>
+<text id="确认中" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="319" y="270.4">确认中</tspan></text>
+</g>
+</g>
+<rect id="Divider" x="38" y="292" width="314" height="1" fill="#E4E9F1" />
+<g id="Transaction/接收 ETH">
+<g id="接收 ETH">
+<rect x="38" y="310.5" width="40" height="40" rx="14" fill="#EBF1FF" />
+<g id="icon/receive">
+<path id="Vector_3" d="M62.375 326.125L53.625 334.875M62.375 334.875H53.625V326.125" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
+</g>
+</g>
+<g id="接收 ETH_2">
+<text id="接收 ETH_3" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="88" y="326">接收 ETH</tspan></text>
+<text id="10:24 · Ethereum" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="88" y="347.8">10:24 · Ethereum</tspan></text>
+</g>
+<g id="Amount and status_2">
+<text id="+0.12 ETH" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="290" y="325.7">+0.12 ETH</tspan></text>
+<text id="已完成" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="319" y="346.4">已完成</tspan></text>
+</g>
+</g>
+<rect id="Divider_2" x="38" y="368" width="314" height="1" fill="#E4E9F1" />
+</g>
+<g id="昨天">
+<text id="昨天_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="24" y="422.3">昨天</tspan></text>
+</g>
+<g id="Yesterday">
+<rect x="24" y="448" width="342" height="180" rx="16" fill="white" />
+<g id="兑换_3">
+<g id="兑换_4">
+<rect x="38" y="479.5" width="40" height="40" rx="14" fill="#F5F7FB" />
+<g id="icon/swap">
+<path id="Vector_4" d="M51 496H65M61.5 499.5L65 496L61.5 492.5M65 503H51M54.5 506.5L51 503L54.5 499.5" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+</g>
+</g>
+<g id="兑换_5">
+<text id="兑换_6" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="88" y="495">兑换</tspan></text>
+<text id="18:42 · Ethereum" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="88" y="516.8">18:42 · Ethereum</tspan></text>
+</g>
+<text id="0.08 ETH" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="242" y="504.7">0.08 ETH</tspan></text>
+</g>
+<rect id="Divider_3" x="38" y="537" width="314" height="1" fill="#E4E9F1" />
+<g id="接收 USDC">
+<g id="接收 USDC_2">
+<rect x="38" y="555.5" width="40" height="40" rx="14" fill="#F5F7FB" />
+<g id="icon/receive_2">
+<path id="Vector_5" d="M62.375 571.125L53.625 579.875M62.375 579.875H53.625V571.125" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#65708A" />
+</g>
+</g>
+<g id="接收 USDC_3">
+<text id="接收 USDC_4" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="88" y="571">接收 USDC</tspan></text>
+<text id="12:16 · Base" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="88" y="592.8">12:16 · Base</tspan></text>
+</g>
+<text id="+500 USDC" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="242" y="580.7">+500 USDC</tspan></text>
+</g>
+<rect id="Divider_4" x="38" y="613" width="314" height="1" fill="#E4E9F1" />
+</g>
+<text id="已显示该账户的全部示例记录" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="24" y="660.4">已显示该账户的全部交易记录</tspan></text>
+</g>
+</g>
+<g id="Footer">
+<rect width="390" height="94" transform="translate(0 750)" fill="white" />
+<g id="action/返回钱包">
+<rect x="24" y="764" width="342" height="52" rx="16" fill="#2457DB" />
+<text id="继续" fill="white" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="165" y="796">返回钱包</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_4_90">
+<rect width="390" height="844" rx="28" fill="white" />
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <title>HD Wallet · 交互原型</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="review-layout">
+  <section class="preview" aria-label="钱包预览">
+    <div class="device-space"><div id="device">
+      <div id="screen"></div><div id="controls"></div><div id="sheet-layer"></div>
+      <div id="toast" role="status" aria-live="polite"></div>
+    </div></div>
+  </section>
+  <aside class="review-panel">
+    <div class="eyebrow">HD WALLET / INTERACTION REVIEW</div>
+    <h1>每一步，都可以亲手试。</h1>
+    <p class="intro">沿用当前设计稿，从首次进入到日常交易，完整体验页面之间的联系。</p>
+    <div class="current"><span>当前页面</span><strong id="page-title">启动与欢迎</strong></div>
+    <div class="review-actions">
+      <button data-review="fresh">首次使用</button><button data-review="funded">有资产首页</button>
+      <button data-review="empty">无资产首页</button><button data-review="restart">重启 App</button>
+    </div>
+    <details open><summary>评审控制</summary>
+      <label class="review-field">平台 <select id="platform"><option value="ios">iOS</option><option value="android">Android</option></select></label>
+      <label class="review-field">交易返回 <select id="transaction-outcome"><option value="success">提交后确认成功</option><option value="pending">保持确认中</option><option value="failure">提交失败</option></select></label>
+      <label class="review-field">网络状态 <select id="network-state"><option value="online">连接正常</option><option value="offline">离线</option></select></label>
+      <label class="review-check"><input id="show-hotspots" type="checkbox">显示点击区域</label>
+      <div class="review-actions compact"><button data-review="fill">填写当前表单</button><button data-review="incoming">收到一笔资产</button><button data-review="gas">补足 Base 网络费</button><button data-review="settle">确认待处理交易</button></div>
+    </details>
+    <details><summary>可体验的流程</summary><p>创建与导入、可选密码、生物识别返回、备份与校验、钱包及账户切换、资产详情与行情周期、发送与网络费、收款码、兑换、交易记录、计价货币、外观与锁定。</p><p>选择“填写当前表单”可填入评审用的无效占位词或地址；也可以手动输入，查看错误反馈。</p></details>
+    <div class="boundary"><strong>仅用于交互评审</strong><p>不连接链上服务，不接收真实资产。生物识别、扫描、分享和交易结果由评审控制返回。不要输入真实助记词、私钥或常用密码。刷新浏览器会重置本次体验。</p></div>
+    <p id="review-status" role="status" aria-live="polite">已准备好。</p>
+  </aside>
+</main>
+<dialog id="system-dialog" aria-labelledby="system-title"><div class="eyebrow">原生能力 · 评审控制</div><h2 id="system-title"></h2><p id="system-copy"></p><div id="system-actions"></div></dialog>
+<script src="assets/qrcode.js"></script><script src="screens.js"></script><script src="core.js"></script><script src="app.js"></script>
+</body></html>

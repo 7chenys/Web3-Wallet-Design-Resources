@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+<g id="资产详情／ETH">
+<g clip-path="url(#clip0_4_18)">
+<rect width="390" height="844" rx="28" fill="white" />
+<g id="Status">
+<rect width="390" height="32" fill="#F5F7FB" />
+<text id="9:41" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Manrope" font-size="12" font-weight="600" letter-spacing="0em"><tspan x="24" y="20.596">9:41</tspan></text>
+<text id="5G   ▰" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="333" y="20.4">5G   ▰</tspan></text>
+</g>
+<g id="Header">
+<rect width="390" height="68" transform="translate(0 32)" fill="#F5F7FB" />
+<g id="返回">
+<g id="icon/back">
+<path id="Vector" d="M44.625 71.25L39.375 66L44.625 60.75" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#14213C" />
+</g>
+</g>
+<g id="Title">
+<text id="Ethereum" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="72" y="65.2">Ethereum</tspan></text>
+<text id="ETH · Ethereum" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="72" y="83.9">ETH · Ethereum</tspan></text>
+</g>
+</g>
+<g id="Viewport">
+<g id="Content">
+<g id="行情">
+<text id="$3,450.60" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Manrope" font-size="34" font-weight="600" letter-spacing="0em"><tspan x="24" y="150.022">3,450.60 USD</tspan></text>
+<g id="Price change">
+<text id="+2.28%" fill="#24764D" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="24" y="180.7">+2.28%</tspan></text>
+<text id="过去 24 小时 · 示例行情" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" letter-spacing="0em"><tspan x="78" y="179.9">过去 24 小时</tspan></text>
+</g>
+</g>
+<g id="Chart period">
+<g id="1时">
+<rect x="24" y="203" width="38" height="26" rx="13" fill="white" />
+<text id="1时_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" font-weight="500" letter-spacing="0em"><tspan x="34" y="220.4">1时</tspan></text>
+</g>
+<g id="1天">
+<rect x="74" y="203" width="38" height="26" rx="13" fill="#EBF1FF" />
+<text id="1天_2" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" font-weight="500" letter-spacing="0em"><tspan x="84" y="220.4">1天</tspan></text>
+</g>
+<g id="1周">
+<rect x="124" y="203" width="38" height="26" rx="13" fill="white" />
+<text id="1周_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" font-weight="500" letter-spacing="0em"><tspan x="134" y="220.4">1周</tspan></text>
+</g>
+<g id="1月">
+<rect x="174" y="203" width="38" height="26" rx="13" fill="white" />
+<text id="1月_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" font-weight="500" letter-spacing="0em"><tspan x="184" y="220.4">1月</tspan></text>
+</g>
+<g id="全部">
+<rect x="224" y="203" width="42" height="26" rx="13" fill="white" />
+<text id="全部_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="11" font-weight="500" letter-spacing="0em"><tspan x="234" y="220.4">全部</tspan></text>
+</g>
+</g>
+<g id="示例价格与成交量">
+<g id="Vector_2">
+<path d="M24 267H318Z" fill="black" />
+<path d="M24 267H318" stroke="#E4E9F1" />
+</g>
+<g id="Vector_3">
+<path d="M24 309H318Z" fill="black" />
+<path d="M24 309H318" stroke="#E4E9F1" />
+</g>
+<g id="Vector_4">
+<path d="M24 351H318Z" fill="black" />
+<path d="M24 351H318" stroke="#E4E9F1" />
+</g>
+<g id="Vector_5">
+<path d="M24 393H318Z" fill="black" />
+<path d="M24 393H318" stroke="#E4E9F1" />
+</g>
+<g id="Vector_6">
+<path d="M30 339V365Z" fill="black" />
+<path d="M30 339V365" stroke="#2457DB" />
+</g>
+<path id="Vector_7" d="M33 347H27V355H33V347Z" fill="#2457DB" />
+<path id="Vector_8" opacity="0.23" d="M33 410H27V414H33V410Z" fill="#2457DB" />
+<g id="Vector_9">
+<path d="M42 339V365Z" fill="black" />
+<path d="M42 339V365" stroke="#8EA4CE" />
+</g>
+<path id="Vector_10" d="M45 347H39V355H45V347Z" fill="#8EA4CE" />
+<path id="Vector_11" opacity="0.23" d="M45 408H39V414H45V408Z" fill="#8EA4CE" />
+<g id="Vector_12">
+<path d="M54 341V365Z" fill="black" />
+<path d="M54 341V365" stroke="#2457DB" />
+</g>
+<path id="Vector_13" d="M57 349H51V355H57V349Z" fill="#2457DB" />
+<path id="Vector_14" opacity="0.23" d="M57 406H51V414H57V406Z" fill="#2457DB" />
+<g id="Vector_15">
+<path d="M66 341V371Z" fill="black" />
+<path d="M66 341V371" stroke="#8EA4CE" />
+</g>
+<path id="Vector_16" d="M69 349H63V361H69V349Z" fill="#8EA4CE" />
+<path id="Vector_17" opacity="0.23" d="M69 404H63V414H69V404Z" fill="#8EA4CE" />
+<g id="Vector_18">
+<path d="M78 349V371Z" fill="black" />
+<path d="M78 349V371" stroke="#2457DB" />
+</g>
+<path id="Vector_19" d="M81 357H75V361H81V357Z" fill="#2457DB" />
+<path id="Vector_20" opacity="0.23" d="M81 402H75V414H81V402Z" fill="#2457DB" />
+<g id="Vector_21">
+<path d="M90 335V367Z" fill="black" />
+<path d="M90 335V367" stroke="#2457DB" />
+</g>
+<path id="Vector_22" d="M93 343H87V357H93V343Z" fill="#2457DB" />
+<path id="Vector_23" opacity="0.23" d="M93 400H87V414H93V400Z" fill="#2457DB" />
+<g id="Vector_24">
+<path d="M102 330V353Z" fill="black" />
+<path d="M102 330V353" stroke="#2457DB" />
+</g>
+<path id="Vector_25" d="M105 338H99V343H105V338Z" fill="#2457DB" />
+<path id="Vector_26" opacity="0.23" d="M105 410H99V414H105V410Z" fill="#2457DB" />
+<g id="Vector_27">
+<path d="M114 330V352Z" fill="black" />
+<path d="M114 330V352" stroke="#8EA4CE" />
+</g>
+<path id="Vector_28" d="M117 338H111V342H117V338Z" fill="#8EA4CE" />
+<path id="Vector_29" opacity="0.23" d="M117 408H111V414H117V408Z" fill="#8EA4CE" />
+<g id="Vector_30">
+<path d="M126 322V352Z" fill="black" />
+<path d="M126 322V352" stroke="#2457DB" />
+</g>
+<path id="Vector_31" d="M129 330H123V342H129V330Z" fill="#2457DB" />
+<path id="Vector_32" opacity="0.23" d="M129 406H123V414H129V406Z" fill="#2457DB" />
+<g id="Vector_33">
+<path d="M138 317V340Z" fill="black" />
+<path d="M138 317V340" stroke="#2457DB" />
+</g>
+<path id="Vector_34" d="M141 325H135V330H141V325Z" fill="#2457DB" />
+<path id="Vector_35" opacity="0.23" d="M141 404H135V414H141V404Z" fill="#2457DB" />
+<g id="Vector_36">
+<path d="M150 317V346Z" fill="black" />
+<path d="M150 317V346" stroke="#8EA4CE" />
+</g>
+<path id="Vector_37" d="M153 325H147V336H153V325Z" fill="#8EA4CE" />
+<path id="Vector_38" opacity="0.23" d="M153 402H147V414H153V402Z" fill="#8EA4CE" />
+<g id="Vector_39">
+<path d="M162 320V346Z" fill="black" />
+<path d="M162 320V346" stroke="#2457DB" />
+</g>
+<path id="Vector_40" d="M165 328H159V336H165V328Z" fill="#2457DB" />
+<path id="Vector_41" opacity="0.23" d="M165 400H159V414H165V400Z" fill="#2457DB" />
+<g id="Vector_42">
+<path d="M174 307V338Z" fill="black" />
+<path d="M174 307V338" stroke="#2457DB" />
+</g>
+<path id="Vector_43" d="M177 315H171V328H177V315Z" fill="#2457DB" />
+<path id="Vector_44" opacity="0.23" d="M177 410H171V414H177V410Z" fill="#2457DB" />
+<g id="Vector_45">
+<path d="M186 301V325Z" fill="black" />
+<path d="M186 301V325" stroke="#2457DB" />
+</g>
+<path id="Vector_46" d="M189 309H183V315H189V309Z" fill="#2457DB" />
+<path id="Vector_47" opacity="0.23" d="M189 408H183V414H189V408Z" fill="#2457DB" />
+<g id="Vector_48">
+<path d="M198 301V322Z" fill="black" />
+<path d="M198 301V322" stroke="#8EA4CE" />
+</g>
+<path id="Vector_49" d="M201 309H195V312H201V309Z" fill="#8EA4CE" />
+<path id="Vector_50" opacity="0.23" d="M201 406H195V414H201V406Z" fill="#8EA4CE" />
+<g id="Vector_51">
+<path d="M210 296V322Z" fill="black" />
+<path d="M210 296V322" stroke="#2457DB" />
+</g>
+<path id="Vector_52" d="M213 304H207V312H213V304Z" fill="#2457DB" />
+<path id="Vector_53" opacity="0.23" d="M213 404H207V414H213V404Z" fill="#2457DB" />
+<g id="Vector_54">
+<path d="M222 296V317Z" fill="black" />
+<path d="M222 296V317" stroke="#8EA4CE" />
+</g>
+<path id="Vector_55" d="M225 304H219V307H225V304Z" fill="#8EA4CE" />
+<path id="Vector_56" opacity="0.23" d="M225 402H219V414H225V402Z" fill="#8EA4CE" />
+<g id="Vector_57">
+<path d="M234 284V317Z" fill="black" />
+<path d="M234 284V317" stroke="#2457DB" />
+</g>
+<path id="Vector_58" d="M237 292H231V307H237V292Z" fill="#2457DB" />
+<path id="Vector_59" opacity="0.23" d="M237 400H231V414H237V400Z" fill="#2457DB" />
+<g id="Vector_60">
+<path d="M246 281V302Z" fill="black" />
+<path d="M246 281V302" stroke="#2457DB" />
+</g>
+<path id="Vector_61" d="M249 289H243V292H249V289Z" fill="#2457DB" />
+<path id="Vector_62" opacity="0.23" d="M249 410H243V414H249V410Z" fill="#2457DB" />
+<g id="Vector_63">
+<path d="M258 281V305Z" fill="black" />
+<path d="M258 281V305" stroke="#8EA4CE" />
+</g>
+<path id="Vector_64" d="M261 289H255V295H261V289Z" fill="#8EA4CE" />
+<path id="Vector_65" opacity="0.23" d="M261 408H255V414H261V408Z" fill="#8EA4CE" />
+<g id="Vector_66">
+<path d="M270 276V305Z" fill="black" />
+<path d="M270 276V305" stroke="#2457DB" />
+</g>
+<path id="Vector_67" d="M273 284H267V295H273V284Z" fill="#2457DB" />
+<path id="Vector_68" opacity="0.23" d="M273 406H267V414H273V406Z" fill="#2457DB" />
+<g id="Vector_69">
+<path d="M282 268V294Z" fill="black" />
+<path d="M282 268V294" stroke="#2457DB" />
+</g>
+<path id="Vector_70" d="M285 276H279V284H285V276Z" fill="#2457DB" />
+<path id="Vector_71" opacity="0.23" d="M285 404H279V414H285V404Z" fill="#2457DB" />
+<g id="Vector_72">
+<path d="M294 268V292Z" fill="black" />
+<path d="M294 268V292" stroke="#8EA4CE" />
+</g>
+<path id="Vector_73" d="M297 276H291V282H297V276Z" fill="#8EA4CE" />
+<path id="Vector_74" opacity="0.23" d="M297 402H291V414H297V402Z" fill="#8EA4CE" />
+<g id="Vector_75">
+<path d="M306 261V292Z" fill="black" />
+<path d="M306 261V292" stroke="#2457DB" />
+</g>
+<path id="Vector_76" d="M309 269H303V282H309V269Z" fill="#2457DB" />
+<path id="Vector_77" opacity="0.23" d="M309 400H303V414H309V400Z" fill="#2457DB" />
+</g>
+<g id="Time labels">
+<text id="00:00" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="10" letter-spacing="0em"><tspan x="24" y="460.5">00:00</tspan></text>
+<text id="08:00" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="10" letter-spacing="0em"><tspan x="129.667" y="460.5">08:00</tspan></text>
+<text id="16:00" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="10" letter-spacing="0em"><tspan x="235.333" y="460.5">16:00</tspan></text>
+<text id="24:00" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="10" letter-spacing="0em"><tspan x="341" y="460.5">24:00</tspan></text>
+</g>
+<g id="My ETH">
+<rect x="24" y="482" width="342" height="113" rx="16" fill="#F5F7FB" />
+<g id="我的持仓">
+<text id="我的持仓_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="40" y="512.7">我的持仓</tspan></text>
+<text id="2.45 ETH" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="295" y="512.7">2.45 ETH</tspan></text>
+</g>
+<g id="资产价值">
+<text id="资产价值_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="40" y="543.7">资产价值</tspan></text>
+<text id="$8,453.97" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="268" y="543.7">8,453.97 USD</tspan></text>
+</g>
+<g id="账户">
+<text id="账户_2" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="40" y="574.7">账户</tspan></text>
+<text id="主钱包 · Account 1" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="231" y="574.7">主钱包 · Account 1</tspan></text>
+</g>
+</g>
+<g id="近期交易">
+<text id="近期交易_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="24" y="632.3">近期交易</tspan></text>
+<text id="查看全部" fill="#2457DB" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="318" y="630.3">查看全部</tspan></text>
+</g>
+<g id="action/资产交易">
+<g id="接收">
+<rect x="24" y="657.5" width="40" height="40" rx="14" fill="#EBF1FF" />
+<g id="icon/receive">
+<path id="Vector_78" d="M48.375 673.125L39.625 681.875M48.375 681.875H39.625V673.125" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
+</g>
+</g>
+<g id="接收_2">
+<text id="接收_3" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="76" y="673">接收</tspan></text>
+<text id="今天 10:24" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="12" letter-spacing="0em"><tspan x="76" y="694.8">今天 10:24</tspan></text>
+</g>
+<text id="+0.12 ETH" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="268" y="682.7">+0.12 ETH</tspan></text>
+</g>
+</g>
+</g>
+<g id="Footer">
+<rect width="390" height="94" transform="translate(0 750)" fill="white" />
+<g id="Asset actions">
+<g id="action/发送">
+<rect x="24" y="764" width="107" height="52" rx="16" fill="#EBF1FF" />
+<text id="取消" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="62.5" y="796">发送</tspan></text>
+</g>
+<g id="action/接收">
+<rect x="141" y="764" width="107" height="52" rx="16" fill="#EBF1FF" />
+<text id="取消_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="179.5" y="796">接收</tspan></text>
+</g>
+<g id="action/兑换">
+<rect x="258" y="764" width="107" height="52" rx="16" fill="#2457DB" />
+<text id="继续" fill="white" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="296.5" y="796">兑换</tspan></text>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_4_18">
+<rect width="390" height="844" rx="28" fill="white" />
+</clipPath>
+</defs>
+</svg>

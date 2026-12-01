@@ -53,7 +53,7 @@
 </g>
 </g>
 <g id="交易中心">
-<text id="交易中心_2" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="24" y="316.3">交易中心</tspan></text>
+
 </g>
 <g id="Quick actions">
 <g id="action/发送">
@@ -82,7 +82,7 @@
 <g id="icon/plus">
 <path id="Vector_8" d="M327 355V369M320 362H334" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
 </g>
-<text id="充值" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="314" y="396.7">充值</tspan></text>
+<text id="充值" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" font-weight="500" letter-spacing="0em"><tspan x="314" y="396.7">入金</tspan></text>
 </g>
 </g>
 <g id="资产概览">

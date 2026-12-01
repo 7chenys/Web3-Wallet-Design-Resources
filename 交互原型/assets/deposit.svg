@@ -15,7 +15,7 @@
 </g>
 </g>
 <g id="Title">
-<text id="充值" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="72" y="73.2">充值</tspan></text>
+<text id="充值" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="72" y="73.2">入金</tspan></text>
 </g>
 </g>
 <g id="Viewport">
@@ -27,7 +27,7 @@
 <path id="Vector_2" d="M195 215.875V228.125M188.875 222H201.125" stroke-width="1.4875" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
 </g>
 </g>
-<text id="充值服务暂未开放" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="22" font-weight="bold" letter-spacing="0em"><tspan x="107" y="302.8">充值服务暂未开放</tspan></text>
+<text id="充值服务暂未开放" fill="#14213C" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="22" font-weight="bold" letter-spacing="0em"><tspan x="107" y="302.8">入金服务暂未开放</tspan></text>
 <text id="你仍可从交易所或其他钱包转入资产。" fill="#65708A" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="13" letter-spacing="0em"><tspan x="40" y="340.7">你仍可从交易所或其他钱包转入资产。</tspan></text>
 </g>
 <g id="action/通过链上接收">

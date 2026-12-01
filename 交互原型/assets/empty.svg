@@ -4,11 +4,11 @@
 <text id="Time" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="24" y="27.8636">9:41</tspan></text>
 <text id="Signal" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="11" letter-spacing="0em"><tspan x="337" y="27.5">5G ▰</tspan></text>
 <path id="21.BalanceCard" d="M346 118H44C32.9543 118 24 126.954 24 138V260C24 271.046 32.9543 280 44 280H346C357.046 280 366 271.046 366 260V138C366 126.954 357.046 118 346 118Z" fill="#2457DB" />
-<text id="21.BalanceTitle" fill="#D9E4FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="13" letter-spacing="0em"><tspan x="44" y="148.727">钱包余额</tspan></text>
+<text id="21.BalanceTitle" fill="#D9E4FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="13" letter-spacing="0em"><tspan x="44" y="148.727">账户总余额</tspan></text>
 <text id="21.Balance" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="36" font-weight="bold" letter-spacing="0em"><tspan x="44" y="203.091">0.00</tspan></text>
 <text id="21.Currency" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="135" y="202.318">USD</tspan></text>
 <text id="21.BalanceNote" fill="#D9E4FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="44" y="251.864">所有网络</tspan></text>
-<text id="21.ActionsTitle" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="15" font-weight="bold" letter-spacing="0em"><tspan x="24" y="309.455">交易中心</tspan></text>
+
 <g id="21.Action0">
 <path id="quick-bg-0" d="M86 327H40C31.1634 327 24 334.163 24 343V383C24 391.837 31.1634 399 40 399H86C94.8366 399 102 391.837 102 383V343C102 334.163 94.8366 327 86 327Z" fill="white" />
 <path id="Vector" d="M63 359V343M69 349L63 343L57 349" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
@@ -27,9 +27,9 @@
 <g id="21.Action3">
 <path id="quick-bg-3" d="M350 327H304C295.163 327 288 334.163 288 343V383C288 391.837 295.163 399 304 399H350C358.837 399 366 391.837 366 383V343C366 334.163 358.837 327 350 327Z" fill="white" />
 <path id="Vector_4" d="M327 342V356M320 349H334" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#2457DB" />
-<text id="quick-label-3" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="315" y="383.864">充值</tspan></text>
+<text id="quick-label-3" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="315" y="383.864">入金</tspan></text>
 </g>
-<text id="21.AssetsTitle" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="15" font-weight="bold" letter-spacing="0em"><tspan x="24" y="430.455">资产中心</tspan></text>
+<text id="21.AssetsTitle" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="15" font-weight="bold" letter-spacing="0em"><tspan x="24" y="430.455">资产概览</tspan></text>
 <path id="21.EmptyCard" d="M346 448H44C32.9543 448 24 456.954 24 468V704C24 715.046 32.9543 724 44 724H346C357.046 724 366 715.046 366 704V468C366 456.954 357.046 448 346 448Z" fill="white" />
 <g id="Wallet-Mark">
 <path id="Mark-plate" d="M204 480H186C178.82 480 173 485.82 173 493V511C173 518.18 178.82 524 186 524H204C211.18 524 217 518.18 217 511V493C217 485.82 211.18 480 204 480Z" fill="#2457DB" />
@@ -38,7 +38,7 @@
 <path id="Vector_7" d="M199.5 504.1C199.969 504.1 200.35 503.719 200.35 503.25C200.35 502.78 199.969 502.4 199.5 502.4C199.031 502.4 198.65 502.78 198.65 503.25C198.65 503.719 199.031 504.1 199.5 504.1Z" fill="#2457DB" />
 </g>
 <text id="21.EmptyTitle" fill="#14213D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" font-weight="bold" letter-spacing="0em"><tspan x="150" y="563.545">还没有资产</tspan></text>
-<text id="21.EmptyBody1" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="13" letter-spacing="0em"><tspan x="91" y="593.727">接收或充值，开始管理你的链上资产</tspan></text>
+<text id="21.EmptyBody1" fill="#68758B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="13" letter-spacing="0em"><tspan x="91" y="593.727">接收或转入资产，开始管理你的链上资产</tspan></text>
 <g id="21.Receive">
 <path id="21.Receive-bg" d="M350 636H40C31.1634 636 24 643.163 24 652V672C24 680.837 31.1634 688 40 688H350C358.837 688 366 680.837 366 672V652C366 643.163 358.837 636 350 636Z" fill="#2457DB" />
 <text id="21.Receive-label" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="bold" letter-spacing="0em"><tspan x="163" y="667.318">接收资产</tspan></text>
